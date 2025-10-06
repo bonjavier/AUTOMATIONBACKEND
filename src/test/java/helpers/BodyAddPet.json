@@ -1,0 +1,18 @@
+{
+  "id": 0,
+  "category": {
+    "id": 0,
+    "name": "#(nameCategory)"
+  },
+  "name": "doggie",
+  "photoUrls": [
+    "https://content.elmueble.com/medio/2024/06/04/golden-retriever_c97b1fdd_240604125307_900x900.jpg"
+  ],
+  "tags": [
+    {
+      "id": 0,
+      "name": "#(nameTags)"
+    }
+  ],
+  "status": "available"
+}

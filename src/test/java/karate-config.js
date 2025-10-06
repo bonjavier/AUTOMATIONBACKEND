@@ -1,18 +1,19 @@
 function fn() {
   var env = karate.env; // get system property 'karate.env'
   karate.log('karate.env system property was:', env);
+  karate.configure('retry', { count: 5, interval: 3000 });
   if (!env) {
     env = 'dev';
   }
   var config = {
     env: env,
-    myVarName: 'someValue'
+    myVarName: 'someValue',
+    pathUrl: '/v2/pet'
   }
   if (env == 'dev') {
-    // customize
-    // e.g. config.foo = 'bar';
-  } else if (env == 'e2e') {
-    // customize
+    config.url = 'https://petstore.swagger.io'
+  } else if (env == 'qa') {
+    config.url = 'https://petstore.swagger.io'
   }
   return config;
 }
