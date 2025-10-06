@@ -13,7 +13,7 @@ import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-public class RunnerTrans {
+public class RunnerTest {
     @Test
     protected void testParallel() {
         Results results = Runner.path("classpath:petstore/getSearchPet.feature")

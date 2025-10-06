@@ -18,7 +18,7 @@ Feature: Consultar una mascota con el status
     And assert responseTime >= responseTimeRange.min && responseTime <= responseTimeRange.max
 
     * def petsByStatus = response
-    * def found = karate.filter(petsByStatus, function(x){ return x.id == id })
+    * def found = karate.filter(petsByStatus, function(x){ return x.id == +id })
     * match found[0].id == id
     * match found[0].status == status
 

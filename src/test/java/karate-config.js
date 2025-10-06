@@ -1,7 +1,7 @@
 function fn() {
   var env = karate.env; // get system property 'karate.env'
   karate.log('karate.env system property was:', env);
-  karate.configure('retry', { count: 5, interval: 3000 });
+  karate.configure('retry', { count: 10, interval: 3000 });
   if (!env) {
     env = 'dev';
   }
