@@ -195,4 +195,6 @@ Para dudas técnicas o problemas:
 3. Verificar la conectividad con la API de PetStore
 
 ---
+<img width="1920" height="911" alt="image" src="https://github.com/user-attachments/assets/c8796b41-fcb1-4fd1-8597-4120441f95e3" />
+
 *Proyecto desarrollado para automatización de pruebas API*
